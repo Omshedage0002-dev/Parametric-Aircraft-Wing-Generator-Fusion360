@@ -2,7 +2,6 @@
 
 An automated, modular Autodesk Fusion 360 Add-In written in Python that generates complete, editable 3D aircraft wing assemblies from user-defined aerodynamic and structural parameters.
 
-![Wing Isometric View](images/wing_isometric.png)
 
 ---
 
@@ -45,17 +44,17 @@ An automated, modular Autodesk Fusion 360 Add-In written in Python that generate
 4. Press **Shift + S**, go to **Add-Ins**, and toggle **ParametricWingGenerator** **On**.
 5. Navigate to **SOLID -> CREATE -> Generate Parametric Wing**, enter your parameters, and click **Generate Wing**.
 
-For full setup and troubleshooting, see [`docs/HOW_TO_USE.md`](docs/HOW_TO_USE.md).
+
 
 ---
 
 ## Results & Outputs
 
 ### 1. Internal Structure (Spars, Ribs & Cutouts)
-![Internal Structure](images/wing_internal_structure.png)
+
 
 ### 2. Fusion 360 Parameter Dialog
-![UI Dialog](images/ui_dialog.png)
+
 
 ### 3. Sample Outputs
 * **3D CAD Export:** [`results/Parametric_Wing.step`](results/Parametric_Wing.step)
