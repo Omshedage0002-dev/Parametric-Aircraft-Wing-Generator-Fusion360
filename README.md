@@ -7,7 +7,6 @@
 
 An automated, modular Autodesk Fusion 360 Add-In written in pure Python that generates complete, editable 3D aircraft wing assemblies—including NACA/custom airfoils, multi-spar layouts, ribs with cutouts and lightening holes, lofted skins, symmetric mirroring, BOM reports, and STEP exports—directly inside Fusion 360.
 
-![Parametric Aircraft Wing Isometric View](images/wing_isometric.png)
 
 ---
 
