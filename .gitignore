@@ -1,0 +1,12 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Fusion 360 temp files
+*.f3d.tmp
